@@ -1,8 +1,8 @@
 [versions]
 
 # Build & Kotlin Compilation
-kotlin = "2.4.21"
-agp = "9.5.1"
+kotlin = "2.5.0"
+agp = "9.5.3"
 vanniktech-maven-publish = "0.37.0"
 
 # Android
@@ -20,8 +20,8 @@ kotlinx-coroutines = "1.11.0"
 kotlinx-browser = "0.5.0"
 
 # Sample app (Compose Multiplatform)
-compose = "1.12.2"
-compose-material3 = "1.9.0"
+compose = "1.13.0"
+compose-material3 = "1.13.0"
 compose-material-icons = "1.7.3"
 androidx-activity-compose = "1.13.0"
 robolectric = "4.17"
